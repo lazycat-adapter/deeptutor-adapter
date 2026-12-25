@@ -1,0 +1,2 @@
+# deeptutor-adapter
+LazyCat adapter for hkuds/deeptutor (Cloner ff4066cb3b02699eb5389a06eaa19e13d0aba9d66c3a9447cd5d0afb59e04d88)
