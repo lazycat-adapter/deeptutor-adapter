@@ -19,7 +19,8 @@ application:
               fileInput: true
 services:
   deeptutor:
-    image: registry.lazycat.cloud/aixinyin/hkuds/deeptutor:d4f9e7d1317f79f6
+    # upstream: ghcr.io/hkuds/deeptutor:1.7.7@sha256:579592f00890a1e0979add973ff61f9a204516648cf483ad2f15edac453355fa
+    image: registry.lazycat.cloud/peter/hkuds/deeptutor:91cc4c4906ba4c9d
     environment:
       - TZ=Asia/Shanghai
       - >-
@@ -55,8 +56,7 @@ services:
         - python
         - '-c'
         - >-
-          import urllib.request;
-          urllib.request.urlopen('http://localhost:8900/health',timeout=3).close()
+          import urllib.request; urllib.request.urlopen('http://localhost:8900/health',timeout=3).close()
       interval: 10s
       timeout: 5s
       retries: 3
