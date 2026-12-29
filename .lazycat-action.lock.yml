@@ -6,7 +6,7 @@ source:
     revision: 79e90e92ed4461fd8abb98edbb5cf44ab4f8c4da
     tag: v1.8.0
 fingerprint: sha256:5e825e20375c6825f6e967cc8a3076ef5ae3934dfac15b62f436e67e31a6282c
-status: packaged
+status: submitted
 images:
     - id: deeptutor
       source_ref: ghcr.io/hkuds/deeptutor:1.8.0@sha256:697fb18f44d5c7e5adf2558984d2a0795205d81f00db864bec63eb671b28183d
@@ -94,3 +94,17 @@ reviews:
       created_at: 2026-12-25T19:51:51.697Z
       submitted_at: 2026-12-25T19:51:51.836891689Z
       checked_at: 2026-12-26T08:33:05.731274311Z
+    - id: 26745
+      source:
+        kind: git
+        version: 1.8.0
+        ref: refs/tags/v1.8.0
+        revision: 79e90e92ed4461fd8abb98edbb5cf44ab4f8c4da
+        tag: v1.8.0
+      fingerprint: sha256:5e825e20375c6825f6e967cc8a3076ef5ae3934dfac15b62f436e67e31a6282c
+      application_version: 1.8.0
+      lpk_sha256: 8d4858019ace270d23891d6204d64ba552e8bb5d3fedda73b28951889c42e847
+      status: waiting
+      created_at: 2026-12-29T09:35:49.64Z
+      submitted_at: 2026-12-29T09:35:49.782112351Z
+      checked_at: 2026-12-29T09:35:49.782112782Z
