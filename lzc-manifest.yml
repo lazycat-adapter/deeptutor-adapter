@@ -19,8 +19,8 @@ application:
               fileInput: true
 services:
   deeptutor:
-    # upstream: ghcr.io/hkuds/deeptutor:1.7.7@sha256:579592f00890a1e0979add973ff61f9a204516648cf483ad2f15edac453355fa
-    image: registry.lazycat.cloud/peter/hkuds/deeptutor:91cc4c4906ba4c9d
+    # upstream: ghcr.io/hkuds/deeptutor:1.8.0@sha256:697fb18f44d5c7e5adf2558984d2a0795205d81f00db864bec63eb671b28183d
+    image: registry.lazycat.cloud/peter/hkuds/deeptutor:e529928f27e1ce3f
     environment:
       - TZ=Asia/Shanghai
       - >-
